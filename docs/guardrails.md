@@ -1,11 +1,11 @@
 # Optional guardrails for Claude Code
 
-tino works fully without these. They turn three rules into configuration,
+protino works fully without these. They turn three rules into configuration,
 so they no longer depend on the agent remembering them. Claude Code's own
 documentation says its instruction files are context, not enforced
 configuration.
 
-tino's installers do not write them. If you want them, add them yourself
+protino's installers do not write them. If you want them, add them yourself
 to `.claude/settings.json`, which is versioned and applies to everyone on
 the project, or to `.claude/settings.local.json`, which applies only on
 your machine. If the file already exists, merge the keys; do not replace
@@ -90,4 +90,4 @@ These rules protect against edits made with the agent's tools. They are
 not a sandbox: a terminal command or a script could still write. To remove
 a guardrail, delete its keys from the settings file.
 
-A future, separate tino plugin may ship these as opt-in hooks.
+A future, separate protino plugin may ship these as opt-in hooks.

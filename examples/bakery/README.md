@@ -1,6 +1,6 @@
 # Los Robles Bakery — recipes and sales analysis
 
-> Fictional example project for tino. The bakery, its numbers and its
+> Fictional example project for protino. The bakery, its numbers and its
 > sources are invented.
 
 A small neighborhood bakery: two people and a wood-fired oven. The owner

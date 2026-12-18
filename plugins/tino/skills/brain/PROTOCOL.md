@@ -238,7 +238,7 @@ and the version marker `<!-- tino: brain vX.Y -->`.
 
 ## Anchoring by environment (the 3 primitives)
 
-| Primitive | Claude Code / Cowork (tino plugin) | Agents with Agent Skills (Codex, Cursor, GitHub Copilot, Gemini CLI…) | Agent without skills |
+| Primitive | Claude Code / Cowork (protino plugin) | Agents with Agent Skills (Codex, Cursor, GitHub Copilot, Gemini CLI…) | Agent without skills |
 |---|---|---|---|
 | 1. The wiki (project files) | the `knowledge/` folder in the repo | same — they are plain files (Obsidian browses them well) | same |
 | 2. Instructions loaded in every session | block in CLAUDE.md pointing to SCHEMA / INDEX | block in AGENTS.md (or the file that agent loads) | block in its system instructions |
@@ -248,5 +248,5 @@ Nothing depends on a provider: text files with wiki links, an instructions
 block and three procedures. **Optional guardrail (Claude Code only)**: with
 the user's OK, the immutability of `sources/` can become project
 configuration — the verifier, in `--guard` mode, blocks editing a raw file
-that already exists. This skill does not write it; tino's documentation
+that already exists. This skill does not write it; protino's documentation
 describes it for users who want it.

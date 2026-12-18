@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic verifier of the wiki's split index (front page + sub-indexes).
 
-Template from the `brain` skill of tino (v2.0). The installer copies it into
+Template from the `brain` skill of protino (v2.0). The installer copies it into
 the project (e.g. `scripts/lint_index.py`). Usage:
 `python3 lint_index.py [wiki-folder]`. Guard mode (optional Claude Code
 control, a PreToolUse hook on Edit|Write): `python3 lint_index.py --guard

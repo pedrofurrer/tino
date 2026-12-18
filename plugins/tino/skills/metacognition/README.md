@@ -37,15 +37,15 @@ until data or an outcome back it.
 
 ## Installation
 
-This skill ships inside the **tino** plugin, together with `continuity` and
+This skill ships inside the **protino** plugin, together with `continuity` and
 `brain`.
 
 **Claude Code:** `claude plugin marketplace add pedrofurrer/tino`, then
-`claude plugin install tino@pfm`. **Codex:**
+`claude plugin install protino@pfm`. **Codex:**
 `codex plugin marketplace add pedrofurrer/tino`, then
-`codex plugin add tino@pfm`; in Codex the rules block goes in `AGENTS.md`
+`codex plugin add protino@pfm`; in Codex the rules block goes in `AGENTS.md`
 and the ritual in `.agents/skills/` (Codex does not read `.claude/skills/`).
-**Claude apps and Cowork:** add tino from the plugin directory when it is
+**Claude apps and Cowork:** add protino from the plugin directory when it is
 listed there. **Other agents that read Agent Skills** (Cursor, GitHub
 Copilot, Gemini CLI and others): copy this folder wherever that agent reads
 skills — several read `.claude/skills/` or `.agents/skills/` in the
@@ -53,7 +53,7 @@ project; check their documentation. The system
 needs a project folder that persists between conversations.
 
 Then, in a session inside the project, say: **"set up metacognition"** (in
-Claude Code you can also run `/tino:metacognition`). The agent explains the
+Claude Code you can also run `/protino:metacognition`). The agent explains the
 system, asks you 3 configuration questions (with sensible defaults) and
 installs it adapted to your project and your language.
 

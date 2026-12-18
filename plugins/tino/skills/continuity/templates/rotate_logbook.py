@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mechanical logbook rotation — moves the oldest entries to the archive.
 
-Template from the `continuity` skill of tino (v2.0). Without `--apply` it is
+Template from the `continuity` skill of protino (v2.0). Without `--apply` it is
 a DRY RUN: it shows which entries it would rotate and how many net bytes it
 frees, touching nothing.
 

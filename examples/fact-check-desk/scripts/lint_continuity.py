@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Continuity verifier — size budgets and integrity of the living documents.
 
-Template from the `continuity` skill of tino (v2.0). The installer copies it
+Template from the `continuity` skill of protino (v2.0). The installer copies it
 into the project (e.g. `scripts/lint_continuity.py`) and writes the
 machine-readable budgets line into PLAN.md (alarm/cap in lines and alarm/cap
 in KB, KB = 1000 bytes; segments separated by «|», all optional):
@@ -13,7 +13,7 @@ in KB, KB = 1000 bytes; segments separated by «|», all optional):
     AGENTS.md…; detected automatically, or fixed with `INSTRUCTIONS=<file>`).
     Warning only: it is paid in every session and its diet is the user's call.
   · `BLOCK n` — line cap of the continuity block; `BLOCK <component> n` for
-    the blocks of the other tino components (default 15). A block is counted
+    the blocks of the other protino components (default 15). A block is counted
     from its heading (`## `) to its version marker, both included, and is
     located BY THE MARKER, so it works in any language. Whatever follows the
     marker (the lesson index, a rituals section) does not count.
@@ -31,7 +31,7 @@ Usage, from the project root (or with --root):
                                                    hook in Claude Code); never fails.
 
 Checks: 1) budgets per document → OK / ALARM (warns) / EXCESS (fails);
-2) the whole instructions file and each tino block (warnings only);
+2) the whole instructions file and each protino block (warnings only);
 3) version marker of the continuity block (the legacy "Sistema: … vX.Y"
 warns: the upgrade replaces the block's text and marker); 4) "at the edge":
 a document in ALARM with less than 3 % of its cap free, in bytes or in lines
@@ -247,7 +247,7 @@ def check_blocks(instructions, block_caps) -> None:
             alarms.append(f"{path.name}: the marker says v{version[0]}.{version[1]} but the continuity block's text is "
                           f"older (it does not mention «--margin»): replace the TEXT with the current template's")
         if version < (2, 0):
-            print(f"  INFO    {component} block{label} is a 1.x block: the tino installer can upgrade it")
+            print(f"  INFO    {component} block{label} is a 1.x block: the protino installer can upgrade it")
     legacies = {}
     for lg in RE_LEGACY.finditer(text):
         component = COMPONENT_ALIASES[lg.group(1)]

@@ -2,7 +2,7 @@
 
 *Leer en español: [es/principles-example.md](es/principles-example.md).*
 
-**This is example output, not a default.** tino installs none of these
+**This is example output, not a default.** protino installs none of these
 rules. They are what the author's own cross-project lessons became after
 months of use in 2026: lessons that were confirmed, graduated with the
 author's OK and rewritten without any reference to the project they came

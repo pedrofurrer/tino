@@ -34,16 +34,16 @@ minimum structure that turns loose sessions into one continuous project.
 
 ## Installation
 
-This skill ships inside the **tino** plugin, together with `metacognition`
+This skill ships inside the **protino** plugin, together with `metacognition`
 and `brain`.
 
 **Claude Code:** add the marketplace and install the plugin:
 `claude plugin marketplace add pedrofurrer/tino`, then
-`claude plugin install tino@pfm`. **Codex:**
+`claude plugin install protino@pfm`. **Codex:**
 `codex plugin marketplace add pedrofurrer/tino`, then
-`codex plugin add tino@pfm`; in Codex the rules block goes in `AGENTS.md`
+`codex plugin add protino@pfm`; in Codex the rules block goes in `AGENTS.md`
 and the ritual in `.agents/skills/` (Codex does not read `.claude/skills/`).
-**Claude apps and Cowork:** add tino from the plugin directory when it is
+**Claude apps and Cowork:** add protino from the plugin directory when it is
 listed there. **Other agents that read Agent Skills** (Cursor, GitHub
 Copilot, Gemini CLI and others): copy this folder wherever that agent reads
 skills — several read `.claude/skills/` or `.agents/skills/` in the
@@ -52,7 +52,7 @@ needs a project folder that persists between conversations: in a one-off
 chat, whatever is written does not survive.
 
 Then, in a session inside the project, say: **"set up continuity"** (in
-Claude Code you can also run `/tino:continuity`). The agent explains the
+Claude Code you can also run `/protino:continuity`). The agent explains the
 system, diagnoses your project, adapts the scale and seeds the documents with
 your real history — in your language.
 

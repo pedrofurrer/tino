@@ -1,9 +1,9 @@
 # Examples
 
 Two fictional projects. Each folder shows the project after one working
-session with tino 2.0: the base files (data, notes, sources) plus
-everything the installers and rituals wrote. Everything in them is
-invented, including the people, the newspaper and the city.
+session with tino 2.0, protino's former name: the base files (data, notes,
+sources) plus everything the installers and rituals wrote. Everything in
+them is invented, including the people, the newspaper and the city.
 
 Each session was a sequence of plain requests from the project's owner,
 listed below in order. The agent's replies are not included; the files show

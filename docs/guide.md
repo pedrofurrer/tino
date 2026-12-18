@@ -1,8 +1,8 @@
-# tino — guide
+# protino — guide
 
 *Leer en español: [es/guide.md](es/guide.md).*
 
-tino gives an AI agent three habits that careful professionals already have:
+protino gives an AI agent three habits that careful professionals already have:
 keeping a record of the work, learning from corrections, and reading sources
 critically. Each habit is a system of plain Markdown files inside your
 project, set up by an installer skill and kept up by the agent. You approve
@@ -167,7 +167,7 @@ For an example of where graduated lessons can end up, see the author's own
 periodic review, when you ask, and at once after a rethink moment, such as a
 refuted premise or a filed error that happens again. It measures how often
 each lesson's error recurred, reformulates the ones that fail, and prunes the
-index. tino does not read your agent's own
+index. protino does not read your agent's own
 memory or past conversations: lessons come from corrections made in the
 session, and they live in the project.
 
@@ -276,7 +276,7 @@ steps.
 
 **Does it replace my agent's memory?** No. Automatic memory saves notes
 that Claude writes itself from your preferences, your corrections and the
-project's context, outside the project; tino keeps the project's record,
+project's context, outside the project; protino keeps the project's record,
 the lessons you approved and a critical wiki, in files the project owns,
 and it does not read that memory.
 

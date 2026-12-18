@@ -1,6 +1,6 @@
 # File formats and fixed tokens
 
-tino writes plain Markdown into your project. The prose is written in your
+protino writes plain Markdown into your project. The prose is written in your
 project's language. A small set of names and markers is read by the verifier
 scripts, so it stays fixed. Those tokens exist in two sets:
 
@@ -12,7 +12,8 @@ The scripts accept both sets, in any mix. A project created with 1.x keeps
 working without changes.
 
 Version markers are HTML comments. They are invisible when rendered and are
-always written in English.
+always written in English. They keep the plugin's former name, `tino`, so
+projects set up before the rename to protino are still recognized.
 
 ## Version markers
 
@@ -104,7 +105,7 @@ Operations are case-insensitive.
 
 ## Scripts installed into your project
 
-The copy of tino in the Claude plugin directory ships no scripts: its
+The copy of protino in the Claude plugin directory ships no scripts: its
 installers set the checks to "by hand" and leave alone any scripts a
 project already has. The rest of this section applies to the copy
 installed from this repository.

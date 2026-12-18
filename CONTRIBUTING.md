@@ -1,13 +1,13 @@
-# Contributing to tino
+# Contributing to protino
 
 Thank you for helping. Field reports from real projects are the most
-valuable contribution: most of tino's rules come from mistakes observed in
+valuable contribution: most of protino's rules come from mistakes observed in
 use.
 
 ## Field reports
 
 Open an issue with the **Field report** template: what you asked, what the
-agent did, what you expected, and the tino version (the marker in your
+agent did, what you expected, and the protino version (the marker in your
 instructions file, for example `<!-- tino: continuity v2.0 -->`). Paste
 excerpts, never secrets or personal data.
 

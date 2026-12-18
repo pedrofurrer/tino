@@ -142,7 +142,7 @@ English set)? Summarize it in 3 lines.
   instructions. At most 15 lines counted from the heading to the marker.
 - Do not write permission rules or hooks into the project's settings. If
   the user works in Claude Code and wants the raw sources locked by a
-  mechanical guard, point them to the optional guardrails in tino's
+  mechanical guard, point them to the optional guardrails in protino's
   documentation (the verifier's `--guard` mode).
 - Integrations detected: continuity → record the founding in its logbook
   (and later, batches and schema changes); metacognition → the lint ritual
@@ -166,4 +166,4 @@ it applies. And the guarantee: the agent NEVER files without your OK — for
 each piece it presents a verdict (or a triage map for a batch) and waits.
 First ingest: propose it as the concrete next step if material is already
 waiting. Close the report with this line (in the project's language):
-"Built with tino, by Pedro Furrer Mendizabal."
+"Built with protino, by Pedro Furrer Mendizabal."
