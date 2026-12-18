@@ -1,6 +1,6 @@
 # Privacy
 
-tino collects nothing and sends nothing. It is a set of text files and four
+protino collects nothing and sends nothing. It is a set of text files and four
 small Python scripts that run on your machine, when your agent runs them.
 The copy in the Claude plugin directory is text files only, with no
 scripts.
@@ -21,6 +21,6 @@ scripts.
   to ingest. It never reads your agent's own memory, your chat history or
   past conversations.
 - **Your conversation** with the agent is governed by your agent provider's
-  terms, exactly as it is without tino.
+  terms, exactly as it is without protino.
 
 Questions: https://github.com/pedrofurrer/tino/issues

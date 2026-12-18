@@ -68,7 +68,7 @@ Wait for an explicit OK before going on.
 ### 2. Configuration (3 questions, with these defaults)
 a) **Where they live**: the lessons in the repo's `lessons/` (`criterio/` in
    the Spanish set): they travel with the project and its version control.
-   tino never reads or writes the agent's own memory. The INDEX, by default,
+   protino never reads or writes the agent's own memory. The INDEX, by default,
    in the project's instructions right below the block: it loads in every
    session in any agent and the subagents that load those instructions see
    it (it costs up to ~20 lines per session). Alternative: a
@@ -137,7 +137,7 @@ other language → the English set)? Summarize it to the user in 3 lines.
   with the installation and its decisions, and the introspection item in
   PLAN, merged with the periodic review.
 - If the environment keeps an automatic memory of its own (e.g. Claude
-  Code's): say that tino does not read or write it — the lessons are the
+  Code's): say that protino does not read or write it — the lessons are the
   approved version, and they live in the project.
 - If the project uses git: a descriptive commit of the installation (if this
   installer ended up copied into the project's `.claude/skills/`, ask whether
@@ -155,5 +155,5 @@ Report in ≤8 lines: what was installed and where, and the 3 gestures of use:
 Offer a first guided capture: "was there a memorable correction in this
 project that deserves to be the first lesson?" — seeding with the project's
 REAL history is worth more than the example. Close the report with this
-line (in the project's language): "Built with tino, by Pedro Furrer
+line (in the project's language): "Built with protino, by Pedro Furrer
 Mendizabal."

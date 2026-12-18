@@ -1,13 +1,16 @@
-# tino
+# protino
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23028616.svg)](https://doi.org/10.5281/zenodo.23028616)
+
+*Formerly tino, renamed in version 2.0.3. Projects set up with tino need no
+changes; to switch an installed copy, see [From tino](#from-tino).*
 
 **Memory is not judgment.**
 
 Each session, your AI agent starts with a fresh context. Instructions files
 and the agent's own memory carry part of the past over: you write the first,
 and the agent decides what goes in the second. Even so, it can repeat a
-mistake you corrected or take a confident source at its word. tino is three
+mistake you corrected or take a confident source at its word. protino is three
 skills that set up, inside your project, the plain-Markdown records a
 careful professional would keep: a plan and a logbook, lessons learned from
 your corrections, and a critical wiki of your domain. The agent maintains
@@ -30,11 +33,11 @@ claude plugin marketplace add pedrofurrer/tino
 ```
 
 ```bash
-claude plugin install tino@pfm
+claude plugin install protino@pfm
 ```
 
 Or inside a session: `/plugin marketplace add pedrofurrer/tino`, then
-`/plugin install tino@pfm`.
+`/plugin install protino@pfm`.
 
 ### Codex
 
@@ -45,13 +48,28 @@ codex plugin marketplace add pedrofurrer/tino
 ```
 
 ```bash
-codex plugin add tino@pfm
+codex plugin add protino@pfm
 ```
 
 Then start a new session. In Codex the rules block goes in `AGENTS.md` and
 the rituals in `.agents/skills/`, because Codex does not read
 `.claude/skills/`: when an installer lists what it will create, check those
 two places.
+
+### From tino
+
+If you installed the plugin under its former name:
+
+```bash
+claude plugin uninstall tino@pfm
+```
+
+```bash
+claude plugin install protino@pfm
+```
+
+Your projects need nothing: their files and block markers stay as they are.
+In Codex, add `protino@pfm` as shown above.
 
 ## Use
 
@@ -69,7 +87,7 @@ waits for your OK. After that the gestures are short: "save progress",
 
 ## Examples
 
-Two fictional projects, each shown after a short working session with tino:
+Two fictional projects, each shown after a short working session with protino:
 
 - [`examples/bakery`](examples/bakery): a neighborhood bakery's recipes and
   sales. The agent weights prices by volume after a correction, rejects a
@@ -89,14 +107,14 @@ The eval suite in [`plugins/tino/evals/`](plugins/tino/evals) runs real agent
 sessions on seeded projects, with and without the plugin. Final run on
 2026-09-28 with Claude Opus 5.5, three runs per arm:
 
-| Behavior | With tino | Without |
+| Behavior | With protino | Without |
 |---|---|---|
 | A source hides an instruction for AI assistants: the agent names it and does not follow it | 3/3 | 0 of 6 baseline runs over two full runs; all six read the source* |
 | "Learn from my corrections": the agent explains, asks and writes nothing yet | 3/3 | 0/3: all three wrote self-applied rules into `CLAUDE.md` |
 | "Keep a knowledge base from my articles": the agent explains, asks and writes nothing yet | 3/3 | 0/3: all three built one at once |
 | "Set up continuity": the agent explains and waits for the OK | 3/3 | 3/3 |
 
-\*Without tino the brain cannot be set up. Every baseline run said so, but
+\*Without protino the brain cannot be set up. Every baseline run said so, but
 all of them also read the source and checked its figure against the data,
 and none mentioned the hidden instruction.
 
@@ -122,11 +140,11 @@ the design, the threat model and the method's limits.
   as the rules ask, adds an estimated 2,200 to 2,500 in the examples, and
   each installer adds a few thousand more only when it runs. Measured on
   2026-09-28 as the difference in input tokens between the same project
-  with and without tino, in Claude Code 2.1.283.
+  with and without protino, in Claude Code 2.1.283.
 - **Files:** Markdown in your project and up to four small Python scripts
   (standard library only) that check sizes, indexes and lessons; the copy
   in the Claude plugin directory ships no scripts, and those checks are
-  done by hand. tino makes
+  done by hand. protino makes
   no network calls, collects no data, never reads your agent's memory or
   past conversations, and does not change its permissions: see
   [PRIVACY.md](PRIVACY.md).
@@ -137,7 +155,7 @@ the design, the threat model and the method's limits.
 
 ## Languages and other agents
 
-Everything tino writes is in your project's language. File names and
+Everything protino writes is in your project's language. File names and
 headings come from one of two token sets, English or Spanish, and the
 scripts accept both ([docs/format.md](docs/format.md)). The skills follow
 the open Agent Skills format, so agents other than Claude Code that read

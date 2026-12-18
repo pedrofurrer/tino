@@ -1,11 +1,11 @@
-# tino
+# protino
 
 **Memory is not judgment.**
 
 Each session, your agent starts with a fresh context and only the part of
 the past that its instructions files and its own memory carry over. It can
 repeat a mistake you already corrected or take a confident source at its
-word. tino addresses this with three skills that set up plain Markdown files
+word. protino addresses this with three skills that set up plain Markdown files
 in your project:
 
 - `continuity` — PLAN, LOGBOOK and ARCHITECTURE, a short rules block and a
@@ -35,10 +35,10 @@ not happen) and copies up to four small Python 3 scripts (standard library
 only) that read your project's files and report; the copy in the Claude
 plugin directory ships no scripts, and those checks are done by hand.
 Nothing is sent anywhere:
-tino makes no network calls and collects no data. It never reads your
+protino makes no network calls and collects no data. It never reads your
 agent's memory or past conversations, and it does not change your agent's
 permission settings.
 
-Created by Pedro Furrer Mendizabal. MIT license (the documentation in the
+Created by Pedro Furrer Mendizabal (called tino until version 2.0.2). MIT license (the documentation in the
 repository's `docs/` under CC BY 4.0). Source, documentation and issues:
 https://github.com/pedrofurrer/tino

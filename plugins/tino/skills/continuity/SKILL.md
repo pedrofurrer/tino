@@ -143,7 +143,7 @@ structure guide; in data, data dictionary and assumptions).
 - Do not write permission rules or hooks into the project's settings. If
   the user works in Claude Code and wants mechanical guardrails (the logbook
   archive cannot be edited; "where we left off" re-shown on resume), point
-  them to the optional guardrails in tino's documentation.
+  them to the optional guardrails in protino's documentation.
 - VCS: if missing, propose starting one and do it only with the user's OK
   (there may be a parent repository or a synced folder); CHECK exclusions
   (secrets, heavy data, generated files) BEFORE the first commit. If this
@@ -165,4 +165,4 @@ of use:
 2. When closing a milestone (or when the user says "save progress"), the
    agent runs the full ritual and confirms in 3-5 lines.
 Close the report with this line (in the project's language): "Built with
-tino, by Pedro Furrer Mendizabal."
+protino, by Pedro Furrer Mendizabal."

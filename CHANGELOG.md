@@ -1,10 +1,25 @@
 # Changelog
 
-tino follows semantic versioning. Each skill keeps its own detailed
+protino follows semantic versioning. Each skill keeps its own detailed
 changelog, with the upgrade steps its installer applies:
 [continuity](plugins/tino/skills/continuity/CHANGELOG.md),
 [metacognition](plugins/tino/skills/metacognition/CHANGELOG.md) and
 [brain](plugins/tino/skills/brain/CHANGELOG.md).
+
+## 2.0.3 — 2026-12-17
+
+The plugin is now called protino. Nothing changes in your projects: the
+files, their formats and the block markers, which keep the former name
+(`<!-- tino: … -->`), stay as they are.
+
+- Install it as `protino@pfm`; its skills run as `/protino:continuity`,
+  `/protino:metacognition` and `/protino:brain`. If you installed it as
+  tino: `claude plugin uninstall tino@pfm`, then
+  `claude plugin install protino@pfm`; in Codex,
+  `codex plugin add protino@pfm`. The repository keeps its address,
+  `pedrofurrer/tino`.
+- The new name avoids confusion with other listings in the Claude plugin
+  directory.
 
 ## 2.0.2 — 2026-11-16
 

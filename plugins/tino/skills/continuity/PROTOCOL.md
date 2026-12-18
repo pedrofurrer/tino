@@ -184,7 +184,7 @@ Without either of them, this protocol works fully on its own.
 
 ## Anchoring by environment (the 3 primitives)
 
-| Primitive | Claude Code / Cowork (tino plugin) | Agents with Agent Skills (Codex, Cursor, GitHub Copilot, Gemini CLI…) | Agent without skills |
+| Primitive | Claude Code / Cowork (protino plugin) | Agents with Agent Skills (Codex, Cursor, GitHub Copilot, Gemini CLI…) | Agent without skills |
 |---|---|---|---|
 | 1. Persistent project artifacts | files in the repo (PLAN / LOGBOOK / ARCHITECTURE) | same — they are plain files | same |
 | 2. Instructions loaded in every session | block in the project's CLAUDE.md | block in AGENTS.md (or the file that agent loads) | block in its system instructions |
@@ -196,6 +196,6 @@ same, measuring and rotating by hand. **Optional guardrails (Claude Code
 only)**: with the user's OK, two rules can become project configuration —
 the logbook archive cannot be edited, and on resume or after compaction a
 hook re-shows the PLAN's "where we left off". This skill does not write
-them; tino's documentation describes them for users who want them. Nothing
+them; protino's documentation describes them for users who want them. Nothing
 in this protocol depends on a provider: text files, an instructions block
 and a procedure; the guardrails only reinforce.

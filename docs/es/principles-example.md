@@ -2,7 +2,7 @@
 
 *Read in English: [../principles-example.md](../principles-example.md).*
 
-**Esto es un resultado de ejemplo, no un valor por defecto.** tino no instala
+**Esto es un resultado de ejemplo, no un valor por defecto.** protino no instala
 ninguna de estas reglas. Son aquello en lo que se convirtieron las lecciones
 transversales del propio autor tras meses de uso en 2026: lecciones que se
 confirmaron, se graduaron con su OK y se reescribieron sin ninguna

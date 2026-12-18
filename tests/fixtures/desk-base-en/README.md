@@ -1,6 +1,6 @@
 # Port Alder Courier — fact-check desk, 2026 mayoral race
 
-> Fictional example project for tino. The city, the newspaper, the
+> Fictional example project for protino. The city, the newspaper, the
 > candidates, the claims and every number are invented. Any resemblance to
 > real places or people is coincidental.
 

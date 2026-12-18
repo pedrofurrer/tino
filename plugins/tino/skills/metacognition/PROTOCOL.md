@@ -83,7 +83,7 @@ the user brings a better strategy; the agent notices a better way too late
    at the next contact. Nothing is filed for good without OK.
 
 **The environment's own memory** (e.g. Claude Code's automatic memory):
-tino does not read or write it. Lessons are captured in the session, with
+protino does not read or write it. Lessons are captured in the session, with
 the user's OK, and live in the project, where the user can review them.
 
 ## Application (4 channels — this is where it is won or lost)
@@ -221,7 +221,7 @@ Without either of them, this protocol works fully on its own.
 
 The system only needs three primitives; here is the map by environment:
 
-| Primitive | Claude Code / Cowork (tino plugin) | Agents with Agent Skills (Codex, Cursor, GitHub Copilot, Gemini CLI…) | Agent without skills |
+| Primitive | Claude Code / Cowork (protino plugin) | Agents with Agent Skills (Codex, Cursor, GitHub Copilot, Gemini CLI…) | Agent without skills |
 |---|---|---|---|
 | 1. Persistent place for lessons | `lessons/` in the repo | `lessons/` in the repo | `lessons/` in the repo |
 | 2. Instructions loaded in every session | block + index in the project's CLAUDE.md | block + index in AGENTS.md (or the file that agent loads) | block + index in its system instructions |

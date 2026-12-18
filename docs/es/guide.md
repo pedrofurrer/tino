@@ -1,8 +1,8 @@
-# tino — guía
+# protino — guía
 
 *Read in English: [../guide.md](../guide.md).*
 
-tino le da a un agente de IA tres hábitos que los profesionales cuidadosos ya
+protino le da a un agente de IA tres hábitos que los profesionales cuidadosos ya
 tienen: llevar registro del trabajo, aprender de las correcciones y leer las
 fuentes con sentido crítico. Cada hábito es un sistema de archivos Markdown
 dentro de tu proyecto: lo arma una skill instaladora y lo mantiene el agente.
@@ -179,7 +179,7 @@ Para ver en qué pueden terminar las lecciones graduadas, están las
 periódica del proyecto, cuando la pides, y de inmediato después de un
 momento de replanteo, como una premisa refutada o un error ya archivado que
 se repite. Mide cuántas veces reincidió el error de cada lección, reformula
-las que fallan y poda el índice. tino no lee la memoria
+las que fallan y poda el índice. protino no lee la memoria
 propia de tu agente ni conversaciones pasadas: las lecciones salen de
 correcciones hechas en la sesión y viven en el proyecto.
 
@@ -292,7 +292,7 @@ conserva cada entrada de la historia y muestra cada cambio para tu OK. El
 
 **¿Reemplaza la memoria de mi agente?** No. La memoria automática guarda
 notas que Claude escribe por su cuenta a partir de tus preferencias, tus
-correcciones y el contexto del proyecto, fuera del proyecto; tino lleva el
+correcciones y el contexto del proyecto, fuera del proyecto; protino lleva el
 registro del proyecto, las lecciones que aprobaste y una wiki crítica, en
 archivos que son del proyecto, y no lee esa memoria.
 

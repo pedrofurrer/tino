@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verifier of the judgment lessons and their index.
 
-Template from the `metacognition` skill of tino (v2.0). The installer copies
+Template from the `metacognition` skill of protino (v2.0). The installer copies
 it into the project (e.g. `scripts/lint_lessons.py`). Usage:
 
   python3 scripts/lint_lessons.py --dir lessons --index CLAUDE.md        (index in the instructions: default)

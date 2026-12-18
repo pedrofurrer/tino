@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression bench for tino — standard library only.
+"""Regression bench for protino — standard library only.
 
 Three layers:
   static  Coherent version in every piece (plugin.json, SKILL, PROTOCOL,
@@ -646,7 +646,7 @@ def main() -> None:
             print(f"{'✓' if ok else '✗'} {name}")
             if not ok and detail:
                 print("    " + detail.strip().replace("\n", "\n    ")[:1500])
-    print(f"tino bench (Python {sys.version.split()[0]}): {len(results) - len(bad)}/{len(results)} cases green.")
+    print(f"protino bench (Python {sys.version.split()[0]}): {len(results) - len(bad)}/{len(results)} cases green.")
     sys.exit(1 if bad else 0)
 
 

@@ -1,5 +1,5 @@
 name: Field report
-description: How tino behaved in a real project, good or bad.
+description: How protino behaved in a real project, good or bad.
 labels: ["field report"]
 body:
   - type: markdown
@@ -8,7 +8,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: tino version
+      label: protino version
       description: "The marker in your instructions file, for example <!-- tino: continuity v2.0 -->."
     validations:
       required: true

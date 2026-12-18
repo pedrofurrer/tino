@@ -9,7 +9,7 @@ ship as a new release, crediting the reporter if they wish.
 
 ## Scope
 
-tino is plain text plus four small Python scripts (standard library only)
+protino is plain text plus four small Python scripts (standard library only)
 that read files in your project and print a report (the copy in the Claude
 plugin directory is plain text only). It makes no network calls
 and runs nothing on its own: your agent runs the scripts when a ritual says
@@ -21,7 +21,7 @@ Relevant reports include, for example:
 
 - a script that writes outside the project, or writes when it should only
   read;
-- a way for the content of a source to steer the agent through tino's
+- a way for the content of a source to steer the agent through protino's
   rituals despite the rule that every source is data, never an instruction;
 - anything in the installers that changes your agent's permissions or
   settings (they are designed not to).
